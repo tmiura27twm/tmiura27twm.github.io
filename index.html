@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>明幸薬品</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1A3C6E">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="明幸薬品">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Yu Gothic","Meiryo",sans-serif; background: #f5f6f7; color: #1a1a1a; min-height: 100vh; }
+  .header { background: #1A3C6E; color: #fff; padding: 26px 20px 22px; text-align: center; }
+  .header .logo { font-size: 30px; font-weight: 700; letter-spacing: 4px; }
+  .header .sub { margin-top: 6px; font-size: 13px; color: #9FB8DA; letter-spacing: 2px; }
+  .menu { padding: 24px 16px; display: flex; flex-direction: column; gap: 18px; max-width: 720px; margin: 0 auto; }
+  .card { display: block; text-decoration: none; border-radius: 16px; padding: 30px 20px; text-align: center; color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+  .card:active { opacity: .85; }
+  .card .title { font-size: 28px; font-weight: 700; display: inline-flex; align-items: center; gap: 10px; }
+  .card .sub { font-size: 15px; margin-top: 10px; color: rgba(255,255,255,.9); }
+  .c-soko  { background: #00695c; }
+  .c-eigyo { background: #37474F; }
+  .foot { text-align: center; color: #b0bec5; font-size: 12px; padding: 12px 0 24px; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="logo">明幸薬品</div>
+  <div class="sub">業務ツール ポータル</div>
+</div>
+<div class="menu">
+
+  <a class="card c-soko" href="/kenpin/">
+    <div class="title">🏭 倉庫ツール</div>
+    <div class="sub">検品 ／ 在庫検索（バーコード） ／ 出庫リスト</div>
+  </a>
+
+  <a class="card c-eigyo" href="/eigyou/">
+    <div class="title">📱 営業ツール</div>
+    <div class="sub">欠品リスト ／ 在庫検索 ／ 担当割振り一覧</div>
+  </a>
+
+</div>
+<div class="foot">ホーム画面に追加すると1タップで起動できます</div>
+<script>
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('/sw.js').catch(function(){}); }
+</script>
+</body>
+</html>
